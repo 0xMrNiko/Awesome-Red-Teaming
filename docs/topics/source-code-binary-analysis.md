@@ -18,3 +18,4 @@
 - [eslint/eslint](https://github.com/eslint/eslint) - Javascript
 - [dpnishant/jsprime](https://github.com/dpnishant/jsprime) - Javascript
 - [phpstan/phpstan](https://github.com/phpstan/phpstan) - PHP
+- [xgbtxy/ap](https://github.com/xgbtxy/ap) - Zero-dependency pure-Rust 10-language AST & Solidity cross-contract CEI static analyzer, FTS5 log sieve, headless CDP QA probe, and 37-tool MCP server (MIT)
