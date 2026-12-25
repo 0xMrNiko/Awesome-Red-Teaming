@@ -22,6 +22,7 @@ AI red teaming needs a different lens than classic infrastructure testing: model
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - model evaluation framework from the UK AI Safety Institute.
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo) - benchmark for evaluating agent security against prompt injection and tool misuse.
 - [Lakera Gandalf](https://gandalf.lakera.ai/) - interactive prompt-injection practice environment.
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - open-source MIT isolated AI agent runtime with 9 built-in tools for validating tool-boundary containment and spend-cap controls.
 
 ## What to test
 
